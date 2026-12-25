@@ -1,85 +1,9 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Werwolf - Download</title>
-<style>
-    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
-  body { background:#0f0f1a; color:white; text-align:center; }
-  header { padding:60px 20px; background: linear-gradient(#1a1a2e, #0f0f1a); }
-  h1 { font-size:3.5rem; }
-  .subtitle { color:#aaa; margin-top:10px; font-size:1.2rem; }
-  .downloads { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:40px 20px; }
-  .card { background:#1e1e35; padding:30px; border-radius:15px; width:240px; }
-  .card .icon { font-size:3rem; }
-  .card h3 { margin:15px 0 5px; }
-  .card p { color:#888; font-size:0.9rem; margin-bottom:20px; }
-  .btn { display:block; background:#e94560; color:white; text-decoration:none; padding:12px; border-radius:8px; font-weight:bold; }
-  .btn:hover { background:#c73650; }
-  .btn.disabled { background:#444; pointer-events:none; }
-  footer { padding:30px; color:#666; }
-  footer a { color:#e94560; }
-</style>
-</head>
-<body>
-
-<header>
-  <h1>🐺 Werwolf</h1>
-  <p class="subtitle">Das Multiplayer-Spiel mit Lobbys, Erzähler und bis zu 8 Spielern</p>
-  <p class="subtitle">Version 1.0.0</p>
-</header>
-
-<section class="downloads">
-  <div class="card">
-    <div class="icon">🪟</div>
-    <h3>Windows</h3>
-    <p>Windows 10 / 11 (.exe)</p>
-    <a class="btn" href="https://github.com/DEIN-NAME/werwolf/releases/download/v1.0.0/Werwolf-Windows.exe">Download</a>
-  </div>
-
-  <div class="card">
-    <div class="icon">🐧</div>
-    <h3>Linux</h3>
-    <p>Ubuntu / Debian (.AppImage)</p>
-    <a class="btn" href="https://github.com/DEIN-NAME/werwolf/releases/download/v1.0.0/Werwolf-Linux.AppImage">Download</a>
-  </div>
-
-  <div class="card">
-    <div class="icon">🤖</div>
-    <h3>Android</h3>
-    <p>Android 8.0+ (.apk)</p>
-    <a class="btn" href="https://github.com/DEIN-NAME/werwolf/releases/download/v1.0.0/Werwolf-Android.apk">Download</a>
-  </div>
-
-  <div class="card">
-    <div class="icon">🍎</div>
-    <h3>iOS</h3>
-    <p>iPhone / iPad</p>
-    <!-- iOS geht nicht direkt als Download, nur über App Store / TestFlight -->
-    <a class="btn" href="https://testflight.apple.com/join/DEIN-CODE">Über TestFlight laden</a>
-  </div>
-</section>
-
-<footer>
-  <p>Quellcode auf <a href="https://github.com/DEIN-NAME/werwolf">GitHub</a></p>
-</footer>
-
-<script>
-  // Automatisch das richtige System hervorheben
-  const ua = navigator.userAgent.toLowerCase();
-  let os = '';
-  if (ua.includes('win')) os = 'Windows';
-  else if (ua.includes('android')) os = 'Android';
-  else if (ua.includes('iphone') || ua.includes('ipad')) os = 'iOS';
-  else if (ua.includes('linux')) os = 'Linux';
-  
-  document.querySelectorAll('.card').forEach(card => {
-    if (card.querySelector('h3').textContent === os) {
-      card.style.border = '2px solid #e94560';
-      card.querySelector('p').textContent += ' - Für dein Gerät empfohlen';
-    }
-  });
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Werwolf Download</title>
+<style>body{background:#0f0f1a;color:#fff;font-family:Arial;text-align:center;padding:40px} .card{background:#1e1e35;padding:25px;margin:15px;display:inline-block;border-radius:15px;width:220px} a{display:block;background:#e94560;color:#fff;padding:12px;border-radius:8px;text-decoration:none;font-weight:bold}</style></head>
+<body><h1>🐺 Werwolf</h1><p>Mit Lobbys, Erzähler, Facecam und bis zu 8 Spielern</p>
+<div class="card"><h2>🪟 Windows</h2><a href="https://github.com/DEIN-NAME/werwolf-download/releases/download/v1.0.0/Werwolf-Windows.exe">Download .exe</a></div>
+<div class="card"><h2>🐧 Linux</h2><a href="https://github.com/DEIN-NAME/werwolf-download/releases/download/v1.0.0/Werwolf-Linux.AppImage">Download</a></div>
+<div class="card"><h2>🤖 Android</h2><a href="https://github.com/DEIN-NAME/werwolf-download/releases/download/v1.0.0/Werwolf-Android.apk">Download .apk</a></div>
+<div class="card"><h2>🍎 iOS</h2><a href="https://DEIN-SPIEL.onrender.com">Im Browser spielen</a></div>
+<p><br><a style="background:#2ecc71" href="https://DEIN-SPIEL.onrender.com">▶ Direkt im Browser spielen</a></p>
+</body></html>
